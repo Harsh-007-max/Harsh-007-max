@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Harsh Bhalodiya, DevOps Engineer. Build, test, ship.">
+<style>
+text{font-family:ui-monospace,'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.b{animation:p 2.4s ease-in-out infinite}.b2{animation-delay:.5s}.b3{animation-delay:1s}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.b{animation:none}}
+</style>
+<defs><pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".12"/></pattern></defs>
+<rect width="1000" height="300" rx="24" fill="#0C0C0D"/><rect width="1000" height="300" rx="24" fill="url(#d)"/>
+<circle cx="54" cy="54" r="6" fill="#D71921"/><text x="72" y="60" font-size="16" letter-spacing="2" fill="#A5A5A0">DEVOPS ENGINEER</text>
+<text x="46" y="134" font-size="56" font-weight="700" fill="#F1F0EC">Harsh Bhalodiya</text>
+<text x="48" y="176" font-size="20" fill="#A5A5A0">CI/CD, containers and self-hosted infrastructure</text>
+<g stroke="#4A4A4F" stroke-width="2"><path d="M188 238h40M368 238h40"/></g>
+<g font-size="17" fill="#F1F0EC">
+<rect x="48" y="216" width="140" height="44" rx="22" fill="#1C1C1F" stroke="#4A4A4F"/><circle class="b" cx="76" cy="238" r="6" fill="#3FB950"/><text x="94" y="244">build</text>
+<rect x="228" y="216" width="140" height="44" rx="22" fill="#1C1C1F" stroke="#4A4A4F"/><circle class="b b2" cx="256" cy="238" r="6" fill="#3FB950"/><text x="274" y="244">test</text>
+<rect x="408" y="216" width="140" height="44" rx="22" fill="#D71921"/><circle class="b b3" cx="436" cy="238" r="6" fill="#fff"/><text x="454" y="244">ship</text></g>
+<g text-anchor="middle"><rect x="690" y="50" width="262" height="96" rx="18" fill="#1C1C1F"/><text x="821" y="100" font-size="38" font-weight="700" fill="#F1F0EC">150+</text><text x="821" y="128" font-size="15" fill="#A5A5A0">apps on one CI/CD setup</text>
+<rect x="690" y="164" width="262" height="96" rx="18" fill="#1C1C1F"/><text x="821" y="214" font-size="38" font-weight="700" fill="#F1F0EC">75%</text><text x="821" y="242" font-size="15" fill="#A5A5A0">smaller Docker image</text></g>
+</svg>
